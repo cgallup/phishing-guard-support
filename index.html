@@ -24,12 +24,12 @@ a { color: #1d5fd1; }
 <h3>Your screenshots</h3>
 <p>Screenshots are read and analyzed on your device using Apple's built-in text recognition. They are never uploaded, and the app does not save your screenshots or results. The app uses the iOS photo picker, so it can see only the single image you choose, not your photo library.</p>
 <h3>Optional online checks</h3>
-<p>After a result appears, you can tap "Run online checks". Only when you tap it, the app sends the domain name found in the message (for example, example.com, and the matching <code>_dmarc</code> lookup) to these public services to check how the domain is set up and how old it is:</p>
+<p>After a result appears, you can tap "Run online checks". Only when you tap it, the app sends the domain names it finds in the message, including domains in links and QR codes (for example, example.com, and the matching <code>_dmarc</code> lookup), to these public services to check how each domain is set up and how old it is:</p>
 <ul>
 <li>Cloudflare DNS over HTTPS (cloudflare-dns.com), to look up mail, SPF and DMARC records.</li>
 <li>rdap.org, which forwards the request to the registry that holds the domain's registration record, to look up the registration date.</li>
 </ul>
-<p>These services can see the domain name and your device's IP address, as with any internet request, and they handle that information under their own privacy policies. Nothing else is sent: not your screenshot, not the message text, and not any personal details. If you never tap the button, the app makes no network requests.</p>
+<p>These services can see the domain names and your device's IP address, as with any internet request, and they handle that information under their own privacy policies. Nothing else is sent: not your screenshot, not the message text, and not any personal details. If you never tap the button, the app makes no network requests.</p>
 <h3>What we do not do</h3>
 <ul>
 <li>No accounts or sign-in.</li>
